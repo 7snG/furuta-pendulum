@@ -1,0 +1,7 @@
+*.slx  binary
+*.mat  binary
+*.STEP -diff
+*.step -diff
+*.pdf  binary
+*.jpg  binary
+*.png  binary

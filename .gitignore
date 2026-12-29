@@ -1,0 +1,25 @@
+# Simulink build / cache
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+*.slxc
+*.autosave
+*.asv
+*.mexw64
+*.mexa64
+*.mexmaci64
+*_acc.exp
+*_acc.lib
+*.exp
+*.lib
+*.obj
+*.o
+# Arduino build outputs
+*.elf
+*.eep
+*.hex
+*.map
+# OS
+.DS_Store
+Thumbs.db
