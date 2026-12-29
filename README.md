@@ -1,16 +1,16 @@
 # Furuta Pendulum – Hybrid & Optimal Control with HIL and Digital Twin
 
 Ain Shams University, Faculty of Engineering – Mechatronics Department
-MCT411 Hybrid Control · MCT413s Control Systems Design (2) · MCT414 Modern Control – Fall 2026
+MCT411 Hybrid Control · MCT413s Control Systems Design (2) · MCT414 Modern Control – Fall 2026  
 **Team 1 · Section 1**
 
 ![Prototype](docs/images/p_rig.jpg)
 
 A rotary inverted (Furuta) pendulum. It is swung up with an energy-based law and balanced with LQR, pole placement or PID, switched by a Stateflow hybrid supervisor. The controller runs in real time on an Arduino Mega (HIL, 200 Hz), and a Simscape digital twin and a Simulink dashboard follow the real encoders.
 
-**Demo video:** https://drive.google.com/file/d/1D_j-x2kgPBQhwfLHa6TQtjbQPgL1hbFB/view?usp=sharing
-**Repository:** https://github.com/7snG/furuta-pendulum
-**Full report:** [docs/Furuta_Pendulum_Report_Team1.pdf](docs/Furuta_Pendulum_Report_Team1.pdf)
+- **Demo video:** https://drive.google.com/file/d/1D_j-x2kgPBQhwfLHa6TQtjbQPgL1hbFB/view?usp=sharing
+- **Simulink models & code:** https://github.com/7snG/furuta-pendulum
+- **Full report:** [docs/Furuta_Pendulum_Report_Team1.pdf](docs/Furuta_Pendulum_Report_Team1.pdf)
 
 ---
 
